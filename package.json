@@ -1,0 +1,26 @@
+{
+  "name": "service-flow-console",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Local Service Flow Console for ProPresenter",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node server.js",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.5",
+    "@tanstack/react-router": "^1.134.23",
+    "clsx": "^2.1.1",
+    "i18next": "^25.6.0",
+    "lucide-react": "^0.552.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-i18next": "^16.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "vite": "^8.0.0"
+  }
+}
